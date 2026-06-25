@@ -25,7 +25,7 @@ def test_check_returns_ops_unread_from_team(fake_service, capsys, monkeypatch):
     _setup(fake_service, monkeypatch)
     fake_service.inject_inbox_message(
         from_addr="teammate@example.com",
-        subject="Dek 進度", body_text="hello", labels=["ops"],
+        subject="專案進度", body_text="hello", labels=["ops"],
     )
     class Args:
         account = None
@@ -34,7 +34,7 @@ def test_check_returns_ops_unread_from_team(fake_service, capsys, monkeypatch):
     assert len(data) == 1
     item = data[0]
     assert item["from"] == "teammate@example.com"
-    assert item["subject"] == "Dek 進度"
+    assert item["subject"] == "專案進度"
     assert item["body"] == "hello"
     for k in ["id", "thread_id", "message_id", "date"]:
         assert k in item
