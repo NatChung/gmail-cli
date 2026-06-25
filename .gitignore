@@ -1,0 +1,17 @@
+.DS_Store
+tmp/
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# Your real account registry — copy accounts.example.json → accounts.json and fill it in
+accounts.json
+
+# Never commit credentials/tokens/runtime state (defense-in-depth; real files live in ~/.config/gmail-cli/)
+**/credentials.json
+**/token-*.json
+**/snooze-until.iso
+**/last-surface.json
+**/ops.log
+**/ops.log.[0-9]

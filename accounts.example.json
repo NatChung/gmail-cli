@@ -1,0 +1,14 @@
+{
+  "config_dir": "~/.config/gmail-cli",
+  "accounts": [
+    {"email": "you@example.com",       "alias": "you",      "display": "You",   "label": "work",     "noise": "medium"},
+    {"email": "work@example.com",      "alias": "work",     "display": "You",   "label": "work",     "noise": "medium"},
+    {"email": "personal@example.com",  "alias": "personal", "display": "You",   "label": "personal", "noise": "high"},
+    {"email": "admin@example.com",     "alias": "admin",    "display": "Admin", "label": "admin",    "noise": "low"},
+    {"email": "you.apple@example.com", "alias": "apple",    "display": "You",   "label": "apple",    "noise": "low"}
+  ],
+  "recipients": {
+    "teammate": "teammate@example.com",
+    "colleague": "colleague@example.com"
+  }
+}
